@@ -1,0 +1,1 @@
+console.log("Spotter GH is running!");
